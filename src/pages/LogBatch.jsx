@@ -23,7 +23,7 @@ const LogBatchForm = () => {
     setLoading(true);
 
     try {
-      const res = await axios.post("https://afiya-backend.onrender.com/api/register-drug", formData);
+      const res = await axios.post("https://afiya-backend-kappa.vercel.app/api/register-drug", formData);
 
       toast.success(
         `✅ ${formData.drugName} (${formData.batchNumber}) logged on Hedera!`,
